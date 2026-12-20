@@ -557,9 +557,9 @@ dependencies = [
 
 [[package]]
 name = "evdevil"
-version = "0.5.2"
+version = "0.5.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "08240da7341a9b81f4bce8f1c6c87010b63bd91052b1f0e0efae17fbb9b9e050"
+checksum = "86ddc693ce1950d54952b51b4769c12d432434357b60aea751182ecf92949afa"
 dependencies = [
  "libc",
  "log",
